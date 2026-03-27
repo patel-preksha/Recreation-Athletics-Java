@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Search</title>
+</head>
+<style>
+         body, h1 {
+    		margin: 0;
+    		padding: 0;
+		}
+		 body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+
+        }
+        .header-container {
+		    display: flex;
+		    justify-content: space-between;
+		    align-items: center;
+		    padding: 1rem;
+		    background-color: #0077c8;
+		    color: #fff;
+}
+
+		.logo {
+		    flex: 1;
+		}
+		
+		nav {
+		    width: 60%; 
+		    text-align: right;
+		}
+		
+		nav ul {
+		    list-style-type: none;
+		    margin: 0;
+		    padding: 0;
+		}
+		
+		nav ul li {
+		    display: inline-block;
+		    margin-left: 20px;
+		    margin-right: 25px;
+		}
+		
+		nav ul li:first-child {
+		    margin-left: 0;
+		}
+		
+		nav ul li a {
+		    color: #fff;
+		    text-decoration: none;
+		    padding: 10px;
+		    border-radius: 5px;
+		    transition: background-color 0.3s ease;
+		    font-size:20px;
+		}
+		
+		nav ul li a:hover {
+		    /*background-color: #555;*/
+		    background-color:#000000;
+		     color: #fff;
+		    text-decoration:none;
+		}
+		        .footer_font_style {
+		        background-color: #0056b3;
+		        /* #0077c8 */
+		        color: #fff;
+		        text-align: center;
+		        padding: 20px 0;
+		    }
+		.footer_font_style h2 {
+		    text-align: center;
+		    color: rgb(247, 247, 251);
+		    font-size: 17px;
+		  }
+		.footer_font_style p {
+		    text-align: center;
+		    color: rgb(244, 244, 251);
+		    font-size: 17px;
+		    margin:0;
+		    
+		  }
+		
+		
+		.footer-social img {
+		    width: 30px;
+		    margin: 0 5px;
+		}
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        /* Style for the search input */
+        .search-container {
+		    margin-bottom: 20px;
+		}
+		
+		#pageSelect input[type="search"] {
+		    width: 500px;
+		    padding: 10px;
+		    border: 1px solid #ccc;
+		    border-radius: 5px;
+		}
+		
+		#pageSelect button {
+		    padding: 10px 15px;
+		    background-color: #007bff;
+		    color: white;
+		    border: none;
+		    border-radius: 5px;
+		    cursor: pointer;
+		}
+		
+		.search-container button:hover {
+		    background-color: #0056b3;
+		}
+		.half-half {
+            border: 1px solid #ccc;
+            display : block;
+            justify-content: space-evenly;
+            /* height: 40%; */
+            margin : 2rem auto;
+            width : 70%;
+            padding: 10px;
+            background-color: #f9f9f9;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+      
+        .left-half, .right-half {
+            width: 30%; /* Adjust as needed */    
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        .left-half {
+            margin-right: 10%; /* Add space between the two divs */
+        }
+        #button1 {
+            width: 100px; /* Set the width */
+            height: 30px; /* Set the height */
+            /* Add more styling as needed */
+            background-color:#007bff ;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+     
+
+   .container {
+            margin: 50px auto;
+            max-width: 800px;
+         /*   background-color: #fff;*/
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        option {
+            color: #2e2e2e;
+        }
+		/* Dropdown button */
+		.dropbtn {
+		    color: #fff;
+		    text-decoration: none;
+		    padding: 10px;
+		    border-radius: 5px;
+		    transition: background-color 0.3s ease;
+		}
+		
+		/* Dropdown container */
+		.dropdown {
+		    position: relative;
+		}
+		
+		/* Dropdown content */
+		.dropdown-content {
+		    display: none;
+		    position: absolute;
+		    background-color: #f9f9f9;
+		    min-width: 160px;
+		    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+		    z-index: 1;
+		    border-radius: 0 0 5px 5px;
+		    width: auto; 
+		    min-width: 100%;
+		    white-space: nowrap; 
+		}
+		
+		/* Show dropdown content on hover */
+		.dropdown:hover .dropdown-content {
+		    display: block;
+		}
+		
+		/* Dropdown links */
+		.dropdown-content a {
+		    display: block;
+		    padding: 10px 15px;
+		    color: #0000FF;
+		    text-decoration: none;
+		    border-radius: 0;
+		    transition: background-color 0.3s ease;
+		    line-height: 30px; /* Adjust line height for vertical alignment */
+		    text-align: center; /* Center text horizontally */
+		}
+		
+		/* Change color of dropdown links on hover */
+		.dropdown-content a:hover {
+		    background-color: #FFFFFF;
+		}
+		
+		/* Hide checkbox */
+		input[type="checkbox"] {
+		    display: none;
+		}
+		
+		/* Show the dropdown content when checkbox is checked */
+		input[type="checkbox"]:checked + .dropdown-content {
+		    display: block;
+		}
+</style>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Recreation and Athletics</h1>
+            </div>
+            <nav>
+                <ul>        
+                    <li><a href="../Home.jsp">Home</a></li>
+                        <li><a href="../sports.html">Sports and Activities</a></li>
+                        <li><a href="/Project_GroupD/LocationServlet">Locations and Rentals</a></li>                       
+                        <li><a href="Athlete/athlete-form.jsp">Athlete Registration</a></li>                         
+		  <li>
+		<div class="dropdown">
+		    <a href="#" class="dropbtn">Membership</a>
+		    <input type="checkbox" id="dropdownCheckbox"> <!-- Checkbox for toggling dropdown -->
+		    <ul class="dropdown-content">
+		        <a href="/Project_GroupD/AllinMembership">AllIn</a>
+		        <a href="/Project_GroupD/SwimMembership">Swim</a>
+		        <a href="/Project_GroupD/FitMembership">Fit</a>
+		        <!-- Add more sports or activities as needed -->
+		    </ul>
+		</div></li>
+		 <li><a href="../camps.jsp">Campus</a></li> 
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+       
+        <select id="pageSelect" onchange="redirectToPage()">
+            <option value=""><h1>Select Membership</h1>.</option>
+            <option value="allInOneMonth.html">One Month Membership</option>
+            <option value="allInThreeMonth.html">Three Month Membership</option>
+            <option value="allInTweleveMonth.html">Twelve Month Membership</option>
+        </select>
+    </div>
+
+    <div class="half-half">
+    <h2 style="text-align: center; color: #007bff">All-in : Adult Three Month</h2>
+    <h3>Category : Adult</h3>
+    <h3>Validity period : Quarterly</h3>
+    <h3>Uses : Unlimited</h3>
+    <h3>Membership type : Individual</h3>
+    <h3>Description : </h3> 
+    All-in Three Month Membership for Adults.
+    <br>
+    <h3>Catalog description : </h3> 
+    All-in memberships are portable and available in 1, 3 or 12 month 
+    terms and include: a 45 minute consultation with a personal trainer, 
+    therapeutic land and water drop-in classes, therapeutic pool time in our
+    warm water therapeutic pools, fully equipped fitness centres with weight 
+    rooms and cardiovascular equipment, weekly drop in group exercise classes,
+    squash courts, recreational swimming, recreational skating, walking tracks, 
+    dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+    court sports and change rooms with day lockers. Amenities and programs vary 
+    by location.
+    <br>
+    <h3>Eligibility</h3>
+    <ul>
+        <li>Age at least 18 years but less than 55 years</li>
+        <li>Mixed</li>
+        <li>Maximum 1 pass</li>
+    </ul>
+    <div style="text-align: center;">
+        <button id="button1"><a href="../LoginPage.jsp" style="text-decoration:none; color:white;">Enroll Now</a></button>
+    </div>    
+    </div>
+
+    <div class="half-half">
+        <h2 style="text-align: center; color: #007bff">All-in : Youth Three Month</h2>
+        <h3>Validity period : Quarterly</h3>
+        <h3>Uses : Unlimited</h3>
+        <h3>Membership type : Individual</h3>
+        <h3>Description : </h3> 
+        All-in Three Month Membership for Youth.
+        <br>
+        <h3>Catalog description : </h3> 
+        All-in memberships are portable and available in 1, 3 or 12 month 
+        terms and include: a 45 minute consultation with a personal trainer, 
+        therapeutic land and water drop-in classes, therapeutic pool time in our
+        warm water therapeutic pools, fully equipped fitness centres with weight 
+        rooms and cardiovascular equipment, weekly drop in group exercise classes,
+        squash courts, recreational swimming, recreational skating, walking tracks, 
+        dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+        court sports and change rooms with day lockers. Amenities and programs vary 
+        by location.
+        <br>
+        <h3>Eligibility</h3>
+        <ul>
+            <li>14 years+</li>
+            <li>Mixed</li>
+            <li>Maximum 1 pass</li>
+        </ul>
+        <div style="text-align: center;">
+            <button id="button1"><a href="../LoginPage.jsp" style="text-decoration:none; color:white;">Enroll Now</a></button>
+        </div>    
+    </div>
+
+    <div class="half-half">
+        <h2 style="text-align: center; color: #007bff">All-in : Full-time students Three Month</h2>
+        <h3>Validity period : Quarterly</h3>
+        <h3>Uses : Unlimited</h3>
+        <h3>Membership type : Individual</h3>
+        <h3>Description : </h3> 
+        All-in Three Month Membership for Full-time students.
+        <br>
+        <h3>Catalog description : </h3> 
+        All-in memberships are portable and available in 1, 3 or 12 month 
+        terms and include: a 45 minute consultation with a personal trainer, 
+        therapeutic land and water drop-in classes, therapeutic pool time in our
+        warm water therapeutic pools, fully equipped fitness centres with weight 
+        rooms and cardiovascular equipment, weekly drop in group exercise classes,
+        squash courts, recreational swimming, recreational skating, walking tracks, 
+        dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+        court sports and change rooms with day lockers. Amenities and programs vary 
+        by location.
+        <br>
+        <h3>Eligibility</h3>
+        <ul>
+        <li>18 years+</li>
+        <li>Mixed</li>
+        <li>Maximum 1 pass</li>
+        </ul>
+        <div style="text-align: center;">
+            <button id="button1"><a href="../LoginPage.jsp" style="text-decoration:none; color:white;">Enroll Now</a></button>
+        </div>    
+    </div>
+
+    <div class="half-half">
+        <h2 style="text-align: center; color: #007bff">All-in : Older adults Three Month</h2>
+        <h3>Validity period : Quarterly</h3>
+        <h3>Uses : Unlimited</h3>
+        <h3>Membership type : Individual</h3>
+        <h3>Description : </h3> 
+        All-in Three Month Membership for Full-time students.
+        <br>
+        <h3>Catalog description : </h3> 
+        All-in memberships are portable and available in 1, 3 or 12 month 
+        terms and include: a 45 minute consultation with a personal trainer, 
+        therapeutic land and water drop-in classes, therapeutic pool time in our
+        warm water therapeutic pools, fully equipped fitness centres with weight 
+        rooms and cardiovascular equipment, weekly drop in group exercise classes,
+        squash courts, recreational swimming, recreational skating, walking tracks, 
+        dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+        court sports and change rooms with day lockers. Amenities and programs vary 
+        by location.
+        <br>
+        <h3>Eligibility</h3>
+            <ul>
+            <li>55 years+</li>
+            <li>Mixed</li>
+            <li>Maximum 1 pass</li>
+            </ul>
+        <div style="text-align: center;">
+            <button id="button1"><a href="../LoginPage.jsp" style="text-decoration:none; color:white;">Enroll Now</a></button>
+        </div>    
+    </div>
+
+    <div class="half-half">
+        <h2 style="text-align: center; color: #007bff">All-in : Older adults Three Month</h2>
+        <h3>Validity period : Quarterly</h3>
+        <h3>Uses : Unlimited</h3>
+        <h3>Membership type : Individual</h3>
+        <h3>Description : </h3> 
+        All-in Three Month Membership for Full-time students.
+        <br>
+        <h3>Catalog description : </h3> 
+        All-in memberships are portable and available in 1, 3 or 12 month 
+        terms and include: a 45 minute consultation with a personal trainer, 
+        therapeutic land and water drop-in classes, therapeutic pool time in our
+        warm water therapeutic pools, fully equipped fitness centres with weight 
+        rooms and cardiovascular equipment, weekly drop in group exercise classes,
+        squash courts, recreational swimming, recreational skating, walking tracks, 
+        dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+        court sports and change rooms with day lockers. Amenities and programs vary 
+        by location.
+        <br>
+        <h3>Eligibility</h3>
+        <ul>
+            <li>55 years+</li>
+            <li>Mixed</li>
+            <li>Maximum 1 pass</li>
+        </ul>
+        <div style="text-align: center;">
+            <button id="button1">Enroll Now</button>
+        </div>    
+    </div>
+
+    <div class="half-half">
+        <h2 style="text-align: center; color: #007bff">All-in : Person with disability Three Month</h2>
+        <h3>Validity period : Quarterly</h3>
+        <h3>Uses : Unlimited</h3>
+        <h3>Membership type : Individual</h3>
+        <h3>Description : </h3> 
+        All-in Three Month Membership for Full-time students.
+        <br>
+        <h3>Catalog description : </h3> 
+        All-in memberships are portable and available in 1, 3 or 12 month 
+        terms and include: a 45 minute consultation with a personal trainer, 
+        therapeutic land and water drop-in classes, therapeutic pool time in our
+        warm water therapeutic pools, fully equipped fitness centres with weight 
+        rooms and cardiovascular equipment, weekly drop in group exercise classes,
+        squash courts, recreational swimming, recreational skating, walking tracks, 
+        dry saunas, steam rooms, drop in water exercise classes, drop in gymnasium 
+        court sports and change rooms with day lockers. Amenities and programs vary 
+        by location.
+        <br>
+        <h3>Eligibility</h3>
+        <ul>
+            <li>25 years+</li>
+            <li>Mixed</li>
+            <li>Maximum 1 pass</li>
+        </ul>
+        <div style="text-align: center;">
+            <button id="button1"><a href="../LoginPage.jsp" style="text-decoration:none; color:white;">Enroll Now</a></button>
+        </div>    
+    </div>   
+    
+    <footer class="footer">
+        <div class="footer_font_style">
+            <h2><span>Recreation & Athletics</span></h2><br>
+            <p>Address: B8T1K7 Mississauga, ON</p>
+            <p>Phone: 223-654-4524</p>
+            <p>recreation&athletics@example.com</p>
+            <div class="footer-social">
+                <img src="facebook.png">
+                <img src="instagram.png">
+                <img src="twitter.png">
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("button1").addEventListener("click", function() {
+            window.location.href = "allin_enroll.html";
+        });
+        function redirectToPage() {
+            var select = document.getElementById("pageSelect");
+            var selectedValue = select.options[select.selectedIndex].value;
+            if (selectedValue) {
+                window.location.href = selectedValue;
+            }
+        }
+    </script>
+</body>
+</html>

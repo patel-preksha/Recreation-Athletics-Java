@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports and Activities</title>
+    <link rel="stylesheet" href="sports_activities.css">
+    <style>
+        body, h1, h2, h3, p, ul, li, a {
+    		margin: 0;
+    		padding: 0;
+		}
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+        }
+
+        .header-container {
+		    display: flex;
+		    justify-content: space-between;
+		    align-items: center;
+		    padding: 1rem;
+		    background-color: #0077c8;
+		    color: #fff;
+		}
+		
+		.logo {
+		    flex: 1;
+		}
+		
+		nav {
+		    width: 60%; /* Fixed width for the navigation */
+		    text-align: right;
+		}
+		
+		nav ul {
+		    list-style-type: none;
+		    margin: 0;
+		    padding: 0;
+		}
+		
+		nav ul li {
+		    display: inline-block;
+		    margin-left: 20px;
+		        margin-right: 25px;
+		}
+		
+		nav ul li:first-child {
+		    margin-left: 0;
+		}
+		
+		nav ul li a {
+		    color: #fff;
+		    text-decoration: none;
+		    padding: 10px;
+		    border-radius: 5px;
+		    transition: background-color 0.3s ease;
+		    font-size:20px;
+		}
+		
+		nav ul li a:hover {
+		    background-color: #555;
+		}
+        .container {
+            max-width:700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        h2 {
+            color: #131313;
+            margin-bottom: 20px;
+            font-size: 34px;
+        }
+
+        /* Adjust the size of sport images */
+        .sport-image {
+            width: 300px; /* Adjust width as needed */
+            height: auto; /* Maintain aspect ratio */
+        }
+        .sports-list, .activities-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between; /* Ensure items are evenly spaced */
+            gap: 20px;
+        }
+
+        .sport, .activity {
+            background-color: #fff;
+            border-radius: 5px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            flex: 0 0 calc(33.33% - 20px);
+        }
+
+        .sport h3, .activity h3 {
+            color: #333;
+        }
+
+        .sport p, .activity p {
+            color: #666;
+            font-size:20px;
+        }
+
+        .sport a, .activity a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #fff;
+            background-color: #333;
+            padding: 8px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .sport a:hover, .activity a:hover {
+            background-color: #555;
+        }
+
+        .footer_font_style {
+            background-color:  #0077c8;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .footer_font_style h2 {
+            text-align: center;
+            color: rgb(247, 247, 251);
+            font-size: 17px;
+        }
+
+        .footer_font_style p {
+            text-align: center;
+            color: rgb(244, 244, 251);
+            font-size: 17px;
+        }
+
+        .footer-social img {
+            width: 30px;
+            margin: 0 5px;
+        }
+        .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #381460;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .join-text {
+            color: #381460;
+            font-weight: bold;
+            font-size: 18px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px #0077c8;
+        }                
+        </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <!--<div class="wrapper">-->
+                <div class="logo">
+                    <h1>Recreation and Athletics</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="Home.jsp">Home</a></li>
+                      	<li>  <a href="sports.html">Sports and Activities</a></li>                      
+                        <li><a href="/Project_GroupD/LocationServlet">Locations and Rentals</a></li>
+                        <li><a href="Athlete/athlete-form.jsp">Athlete Registration</a></li>
+                        <li><a href="/Project_GroupD/AllinMembership">Membership</a></li>
+                        <li><a href="camps.jsp">Campus</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </header>
+    <section id="sports">
+        <div class="container">
+            <h2>Sports</h2>
+            <div class="sports-list">
+                <div class="sport">
+                    <img class="sport-image" src="Images/basketball_image.jpg" alt="Basketball">
+                    <br><br>
+                    <h3>Basketball</h3><br>
+                    <p>Play basketball and improve your skills.</p><br>
+                
+                    <a href="Sports/basketball.html">Learn More</a>
+                </div>
+                <div class="sport">
+                    
+                    <img class="sport-image" src="Images/SOCCER1.JPG" alt="Soccer"><br><br>
+                    <h3>Soccer</h3><br>
+                    <p>Join our soccer team and compete.</p><br>
+                    <a href="Sports/soccer.html">Learn More</a>
+                </div>
+                <div class="sport">
+                    <img class="sport-image" src="Images/tennis_img.jpg" alt="Tennis"><br><br>
+                    <h3>Tennis</h3><br>
+                    <p>Hit the court and enjoy tennis matches.</p><br>
+                    <a href="Sports/tennis.html">Learn More</a>
+                </div>
+                    <div class="sport">
+                        
+                        <img class="sport-image" src="Images/vollyball_img.jpg" alt="Vollyball"><br><br>
+                        <h3>Vollyball</h3><br>
+                        <p>Join our vollyball team and compete.</p><br>
+                        <a href="Sports/vollyball.html">Learn More</a>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <div class="container">
+            <h2>Activities</h2>
+            <div class="activities-list">
+                <div class="activity">
+                    
+                    <img class="sport-image" src="Images/YOGA1.JPG" alt="Yoga"><br><br>
+                    <h3>Yoga Classes</h3><br>
+                    <p>Relax your mind and body with yoga.</p><br>
+                    <a href="Sports/yoga.html">Learn More</a>
+                </div>
+                <div class="activity">
+                    
+                    <img class="sport-image" src="Images/ZUMBA1.JPG" alt="Zumba"><br><br>
+                    <h3>Zumba</h3><br>
+                    <p>Dance your way to fitness with Zumba.</p><br>
+                    <a href="Sports/zumba.html">Learn More</a>
+                </div>
+                <div class="activity">
+                    
+                    <img class="sport-image" src="Images/ROCKCLIMBING.JPG" alt="rock-climbing"><br><br>
+                    <h3>Rock Climbing</h3><br>
+                    <p>Challenge yourself with rock climbing.</p><br>
+                    <a href="Sports/rockclimbing.html">Learn More</a>
+                </div>
+                <div class="activity">
+                    
+                    <img class="sport-image" src="Images/swimming.jpg" alt="swimming"><br><br>
+                    <h3>Swimming</h3><br>
+                    <p>Challenge yourself with swimming.</p><br>
+                    <a href="Sports/swimming.html">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+
+    <footer class="footer_font_style">
+        <div>
+            <h2><span>Recreation & Athletics</span></h2><br>
+            <p>Address: B8T1K7 Mississauga, ON</p>
+            <p>Phone: 223-654-4524</p>
+            <p>recreation&athletics@example.com</p>
+            <div class="footer-social">
+                <img src="Images/facebook.png">
+                <img src="Images/instagram.png">                    
+                <img src="Images/twitter.png"> 
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

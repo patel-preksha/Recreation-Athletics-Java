@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recreation and Athletics</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+           	background: url('Images/Img1.jpg');
+           	background-size: cover; /* Cover the entire viewport */
+  			background-repeat: no-repeat; /* Do not repeat the image */
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background-color: #0077c8;
+            color: #fff;
+        }
+        .logo {
+            flex: 1; /* Allow the logo to take available space */
+        }
+
+        nav {
+            flex: 1; /* Allow the navigation to take available space */
+            text-align: right; /* Align the navigation to the right */
+        }
+
+        nav ul {
+            /display: flex;/
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-left: 20px;
+            
+        }
+        nav ul li:first-child {
+            margin-left: 0;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #555;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        </style>
+</head>
+<body>
+    
+    <header>
+        <div class="main">
+            <div class="wrapper">
+                <div class="logo">
+                    <h1>Recreation and Athletics</h1>
+                    </div>
+            <nav>
+                <ul>
+                    <li><a href="sports.html">Sports and Activities</a></li>
+                    <li><a href="LocationServlet">Locations and Rentals</a></li>
+                    <li><a href="campus.html">Campus</a></li>
+                    <li><a href="athlete-form.jsp">Membership</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="welcome-text">
+        <!--<h1> is a first level heading element -->
+        <h1>Welcome to <br><span>Recreation and Athletics!!</span></h1><br>
+         <!--<p> element represents a paragraph-->       
+        <p>Explore our facilities, activities, and membership options to stay active and healthy!</p>
+        
+    </div>
+
+<footer class="footer_font_style">
+    <div>
+        <!--<h1> is a first level heading element -->
+        <h2><span>Recreation & Athletics</span></h2><br>
+         <!--<p> element represents a paragraph-->       
+        <p>Address: B8T1K7 Mississauga, ON</p>
+        <p>Phone: 223-654-4524</p>
+        <p>recreation&athletics@example.com</p>
+        <div class="footer-social">
+            <img src="Images/facebook.png">
+            <img src="Images/instagram.png">                    
+            <img src="Images/twitter.png"> 
+            </div> 
+
+    </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

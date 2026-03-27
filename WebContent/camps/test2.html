@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports and Recreation</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Custom Styles */
+
+        /* Slider */
+        .slider-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .slider-item {
+            position: relative;
+            text-align: center;
+            color: #fff;
+            height: 500px; /* Adjust height as needed */
+        }
+
+        /* Camp Cards */
+        .camp-card {
+            position: relative;
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+
+        .camp-card:hover {
+            transform: scale(1.05);
+        }
+
+        .camp-slider-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .camp-slider-item {
+            position: relative;
+            text-align: center;
+            color: #fff;
+            height: 200px; /* Adjust height as needed */
+        }
+
+        /* Camp Details */
+        .camp-details {
+            display: none;
+            margin-top: 10px;
+        }
+
+        .camp-details.active {
+            display: block;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #343a40;
+            color: #fff;
+            padding: 10px 0;
+        }
+
+        .main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffc107;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background-color: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .testimonial .owl-carousel {
+            margin-top: 50px;
+        }
+
+        .testimonial .owl-carousel .item {
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial .owl-carousel .item img {
+            width: 80px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .testimonial .owl-carousel .item p {
+            font-size: 16px;
+            color: #343a40;
+            margin-bottom: 20px;
+        }
+
+        .testimonial .owl-carousel .item h3 {
+            font-size: 18px;
+            color: #343a40;
+            margin: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 60px 0;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer ul li {
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        footer .social-links a {
+            display: inline-block;
+            color: #fff;
+            margin-right: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="main">
+            <div class="logo">
+                <h1>Recreation and Athletics</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="sports.html">Sports and Activities</a></li>
+                    <li><a href="locations.html">Locations and Rentals</a></li>
+                    <li><a href="camps.html">Camps</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Slider section -->
+        <section class="slider-section">
+            <div class="owl-carousel owl-theme">
+                <div class="slider-item">
+                    <img src="camp1.png" alt="Slider Image">
+                    <div class="slider-quote">
+                        <p><h1>"Join us for an unforgettable camping experience!"</h1></p>
+                    </div>
+                </div>
+                <div class="slider-item">
+                    <img src="camp2.png" alt="Slider Image">
+                    <div class="slider-quote">
+                        <p><h1>"Discover nature and make memories at our camps!"</h1></p>
+                    </div>
+                </div>
+                <div class="slider-item">
+                    <img src="camp3.png" alt="Slider Image">
+                    <div class="slider-quote">
+                        <p><h1>"Adventure awaits at our exciting camp programs!"</h1></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities">
+            <h2 class="mb-3 text-center">Explore Our Activities</h2>
+            <div class="row">
+                <!-- Camp cards go here -->
+                <div class="col-md-4 mb-3">
+                    <div class="card camp-card">
+                        <div class="owl-carousel owl-theme">
+                            <div class="camp-slider-item">
+                                <img src="camp1_1.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp1_2.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp1_3.png" alt="Camp Slider Image">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-sun mr-2"></i> CREATIVE</h5>
+                            <p class="card-text">Camps like Dance, Creative Writing, Visual & Digital Arts, Drama, and Music encourage creativity and imaginative thinking.</p>
+                            <a href="#" class="btn btn-primary learn-more-btn">Learn More</a>
+                            <a href="#" class="btn btn-success register-btn">Register</a>
+                            <div class="camp-details">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Venue</th>
+                                            <th>Timings</th>
+                                            <th>Age Requirements</th>
+                                            <th>Slot Availability</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Mississauga Valley Gymnasium</td>
+                                            <td>9:00 AM - 12:00 PM</td>
+                                            <td>6-8 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Burnhamthorpe Community Centre</td>
+                                            <td>10:00 AM - 1:00 PM</td>
+                                            <td>6-9 years</td>
+                                            <td>Full</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Erin Mills Sportsplex</td>
+                                            <td>1:00 PM - 4:00 PM</td>
+                                            <td>8-12 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Second activity card -->
+                <div class="col-md-4 mb-3">
+                    <div class="card camp-card">
+                        <div class="owl-carousel owl-theme">
+                            <div class="camp-slider-item">
+                                <img src="camp2_1.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp2_2.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp2_3.png" alt="Camp Slider Image">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-sun mr-2"></i> SPORTS</h5>
+                            <p class="card-text">Instruction for all skill levels. Sports camps like biking, golf, soccer, basketball, skateboarding, and tennis include skills development, techniques, and sportsmanship.</p>
+                            <a href="#" class="btn btn-primary learn-more-btn">Learn More</a>
+                            <a href="#" class="btn btn-success register-btn">Register</a>
+                            <div class="camp-details">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Venue</th>
+                                            <th>Timings</th>
+                                            <th>Age Requirements</th>
+                                            <th>Slot Availability</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Mississauga Valley Gymnasium</td>
+                                            <td>9:00 AM - 12:00 PM</td>
+                                            <td>6-8 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Burnhamthorpe Community Centre</td>
+                                            <td>10:00 AM - 1:00 PM</td>
+                                            <td>6-9 years</td>
+                                            <td>Full</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Erin Mills Sportsplex</td>
+                                            <td>1:00 PM - 4:00 PM</td>
+                                            <td>8-12 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Third activity card -->
+                <div class="col-md-4 mb-3">
+                    <div class="card camp-card">
+                        <div class="owl-carousel owl-theme">
+                            <div class="camp-slider-item">
+                                <img src="camp3_1.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp3_2.png" alt="Camp Slider Image">
+                            </div>
+                            <div class="camp-slider-item">
+                                <img src="camp3_3.png" alt="Camp Slider Image">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-sun mr-2"></i> LEARNING</h5>
+                            <p class="card-text">Hands-on and interactive camps include science, engineering and robotics, technology, and our natural environment.</p>
+                            <a href="#" class="btn btn-primary learn-more-btn">Learn More</a>
+                            <a href="#" class="btn btn-success register-btn">Register</a>
+                            <div class="camp-details">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Venue</th>
+                                            <th>Timings</th>
+                                            <th>Age Requirements</th>
+                                            <th>Slot Availability</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Mississauga Valley Gymnasium</td>
+                                            <td>9:00 AM - 12:00 PM</td>
+                                            <td>6-8 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Burnhamthorpe Community Centre</td>
+                                            <td>10:00 AM - 1:00 PM</td>
+                                            <td>6-9 years</td>
+                                            <td>Full</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Erin Mills Sportsplex</td>
+                                            <td>1:00 PM - 4:00 PM</td>
+                                            <td>8-12 years</td>
+                                            <td>Slots Available</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Form section -->
+        <section id="registration-form" class="camp-details">
+            <h2 class="mb-3 text-center">Register for Activity</h2>
+            <form class="registration-form" id="registrationForm" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your name" required pattern="[A-Za-z\s]+">
+                    <small>Only characters are allowed.</small>
+                </div>
+                <div class="form-group">
+                    <label for="number">Phone Number</label>
+                    <input type="tel" class="form-control" id="number" placeholder="Enter your phone number" required pattern="[0-9]{10}">
+                    <small>10-digit format: 1234567890</small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" class="form-control" id="email" aria-describedby="emailHelp"
+                        placeholder="Enter email" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}">
+                    <small>Example: example@example.com</small>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" class="form-control" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <input type="time" class="form-control" id="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="venue">Venue</label>
+                    <input type="text" class="form-control" id="venue" placeholder="Enter venue" required>
+                </div>
+                <div class="form-group">
+                    <label for="activity-type">Type of Activity</label>
+                    <select class="form-control" id="activity-type" required>
+                        <option value="" selected disabled>Select activity type</option>
+                        <option value="sport">Sport</option>
+                        <option value="creative">Creative</option>
+                        <option value="learning">Learning</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonial">
+            <div class="container">
+                <h2 class="text-center mb-5">What Our Participants Say</h2>
+                <div class="owl-carousel owl-theme">
+                    <div class="item">
+                        <img src="person1.jpg" alt="Person" class="img-fluid rounded-circle">
+                        <p>"The experience at this camp was fantastic! I made new friends and learned so much about nature."</p>
+                        <h3>John Doe</h3>
+                    </div>
+                    <div class="item">
+                        <img src="person2.jpg" alt="Person" class="img-fluid rounded-circle">
+                        <p>"The instructors were very knowledgeable and helpful. I enjoyed every activity we did!"</p>
+                        <h3>Jane Smith</h3>
+                    </div>
+                    <div class="item">
+                        <img src="person3.jpg" alt="Person" class="img-fluid rounded-circle">
+                        <p>"My kids had a blast at this camp! They can't wait to come back next year. Thank you for the wonderful experience!"</p>
+                        <h3>Michael Johnson</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Navigation</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Activities</a></li>
+                        <li><a href="#">Facilities</a></li>
+                        <li><a href="#">Programs</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="fa fa-facebook"></a>
+                        <a href="#" class="fa fa-twitter"></a>
+                        <a href="#" class="fa fa-linkedin"></a>
+                        <a href="#" class="fa fa-youtube"></a>
+                        <a href="#" class="fa fa-instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2024 Recreation and Athletics</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Font Awesome JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            // Initialize Owl Carousel for sliders
+            $('.owl-carousel').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                items: 1,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                autoplayHoverPause: true
+            });
+
+            // Show camp details on "Learn More" click
+            $('.learn-more-btn').click(function () {
+                $(this).siblings('.camp-details').toggleClass('active');
+            });
+        });
+
+        $(document).ready(function () {
+            // Existing owl carousel initialization and hover effect code
+             $('.learn-more-btn').click(function () {
+                $(this).siblings('.camp-details').toggleClass('active');});
+
+            // Handle click on register buttons
+            $('.register-btn').click(function () {
+                $('#activities').hide(); // Hide activities section
+                    $('#registration-form').addClass('active'); // Show registration form
+                        return false; // Prevent default link behavior
+                    });
+                });
+
+                $(document).ready(function () {
+    // Existing owl carousel initialization and hover effect code
+
+    $('.learn-more-btn').click(function () {
+        $(this).siblings('.camp-details').toggleClass('active');
+        $('#list-view').hide(); // Hide list view when "Learn More" is clicked
+    });
+
+    // Handle click on register buttons
+    $('.register-btn').click(function () {
+        $('#activities').hide(); // Hide activities section
+        $('#registration-form').addClass('active'); // Show registration form
+        $('#list-view').hide(); // Hide list view when registering
+        return false; // Prevent default link behavior
+    });
+});
+
+
+function validateForm() {
+        var name = document.getElementById("name").value;
+        var number = document.getElementById("number").value;
+        var email = document.getElementById("email").value;
+        var date = document.getElementById("date").value;
+        var time = document.getElementById("time").value;
+        var venue = document.getElementById("venue").value;
+        var activityType = document.getElementById("activity-type").value;
+
+        // Name validation: only characters allowed
+        if (!/^[a-zA-Z\s]+$/.test(name)) {
+            alert("Please enter only characters in the name field.");
+            return false;
+        }
+
+        // Mobile number validation: 10 digits only
+        if (!/^\d{10}$/.test(number)) {
+            alert("Please enter a valid 10-digit phone number.");
+            return false;
+        }
+
+        // Email validation using a regular expression
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            alert("Please enter a valid email address.");
+            return false;
+        }
+
+        // Date, time, venue, and activity type are required by default (HTML5)
+
+        return true; // Form submission allowed if all validations pass
+    }
+    </script>
+</body>
+
+</html>
+
+                       
+

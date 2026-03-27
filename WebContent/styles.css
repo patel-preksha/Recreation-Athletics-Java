@@ -1,0 +1,152 @@
+/* Resetting default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: url('Images/Img1.jpg');
+  background-size: cover; /* Cover the entire viewport */
+  background-repeat: no-repeat; /* Do not repeat the image */
+
+}
+h1{
+  align-content: center;
+
+}
+header {
+  /*padding: 10px 0;*/
+  overflow: hidden; /* Clearfix */
+  background-color: rgba(72, 134, 211, 0.5); /* semi-transparent background for readability */
+}
+
+.logo-section {
+  background-color: lightblue /* Set background color to transparent */
+  
+  
+}
+
+.logo {
+  /*display: flex;*/
+  padding: 20px 0;
+  text-align: center;
+}
+.logo img {
+  width: 30px; /* Adjust the width of your logo */
+  height: auto; /* Maintain aspect ratio */
+  margin-right: 10px; /* Add some spacing between the logo and text */
+  
+}
+
+.logo h1 {
+  font-size: 44px;
+  font-weight: bold;
+  color: #f2f6f7; /* Set logo text color */
+  margin: 0;
+  text-align: left;
+}
+.logo-section img {
+  margin-right: 5px; /* Adjust the margin as needed */
+}
+
+.nav-section {
+  background-color: transparent; /* Set background color to transparent */
+  
+  
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  color: #f8f7f7fd; /* Change to your desired hover color */
+}
+
+section {
+  padding: 50px 0;
+  background-color: rgba(255, 255, 255, 0.8); /* semi-transparent background for readability */
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.welcome-text{
+  width: 600px;
+  height: 300px;
+  margin: 20% auto;
+  text-align: center;
+}
+.welcome-text h1 {
+  text-align: center;
+  /*color: #e8f4f9;*/
+  color:red;
+  text-transform: uppercase;
+  font-size: 60px;
+  margin-top: 75px;
+}
+.welcome-text p {
+  text-align: center;
+  color: rgb(239, 245, 249);
+  font-size: 20px;
+  
+}
+.welcome-text a{
+  border: 1px solid #fff;
+  padding: 10px 25px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-top: 20px;
+  display: inline-block;
+  color:rgb(5, 5, 142);
+}
+.welcome-text a:hover{
+  background: #fff;
+  color:transparent;
+}
+span{
+  font-family: segoe print;
+  text-transform: capitalize;
+}
+
+.footer_font_style {
+  background-color:  #0077c8;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  
+}
+.footer_font_style h2 {
+  text-align: center;
+  color: rgb(247, 247, 251);
+  font-size: 17px;
+}
+.footer_font_style p {
+  text-align: center;
+  color: rgb(244, 244, 251);
+  font-size: 17px;
+}
+
+
+.footer-social img {
+  width: 30px;
+  margin: 0 5px;
+}
